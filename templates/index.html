@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muaaviya — Motion Designer & Video Editor</title>
+    <meta
+      name="description"
+      content="Muaaviya — Freelance motion designer and video editor crafting engaging visual stories. Available for motion graphics, short-form edits, and brand visuals."
+    />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23c8ff00'/><text x='6' y='24' font-size='20' fill='%23000'>M</text></svg>"
+    />
+  </head>
+  <body>
+    <!-- CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-cross"></div>
+    <div class="cursor-bracket"><span></span></div>
+
+    <!-- MOBILE NAV DRAWER -->
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="#portfolio" class="mobile-link">Work</a>
+      <a href="#clients" class="mobile-link">Clients</a>
+      <a href="#services" class="mobile-link">Services</a>
+      <a
+        href="https://forms.google.com"
+        target="_blank"
+        rel="noopener"
+        class="mobile-cta"
+        >Hire Me →</a
+      >
+    </div>
+
+    <!-- NAV -->
+    <nav>
+      <a href="#" class="nav-logo">MUAAVIYA<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#portfolio">Work</a></li>
+        <li><a href="#clients">Clients</a></li>
+        <li><a href="#services">Services</a></li>
+        <li>
+          <a
+            href="https://forms.google.com"
+            target="_blank"
+            rel="noopener"
+            class="nav-cta"
+            >Hire Me</a
+          >
+        </li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-bg">
+        <canvas id="hero-canvas"></canvas>
+      </div>
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+
+      <div class="hero-content">
+        <div class="hero-badge">Available for projects</div>
+        <h1>
+          <span class="line">Motion</span>
+          <span class="line stroke">Designer</span>
+          <span class="line">&amp; <span class="accent">Editor.</span></span>
+        </h1>
+        <p class="hero-sub">
+          Crafting engaging visual stories through motion graphics, short-form
+          edits, and creative visual storytelling.
+        </p>
+        <div class="hero-actions">
+          <a
+            href="https://forms.google.com"
+            target="_blank"
+            rel="noopener"
+            class="btn-primary"
+          >
+            GET WORK DONE
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path
+                d="M1 7h12M7 1l6 6-6 6"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </a>
+          <a href="#portfolio" class="btn-ghost"> View Work </a>
+        </div>
+      </div>
+
+      <div class="scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio">
+      <div class="portfolio-header">
+        <div>
+          <div class="section-label reveal">Selected Work</div>
+          <h2 class="section-title reveal reveal-delay-1">
+            Things I've<br />Made Move.
+          </h2>
+        </div>
+        <div class="portfolio-tabs reveal">
+          <button class="tab-btn active" data-cat="all">All</button>
+          <button class="tab-btn" data-cat="motion">Motion</button>
+          <button class="tab-btn" data-cat="shortform">Short-form</button>
+          <button class="tab-btn" data-cat="other">Other</button>
+        </div>
+      </div>
+
+      <div class="portfolio-grid reveal">
+        <!-- Item 1 – featured -->
+        <div class="work-item" data-cat="motion">
+          <div class="work-placeholder c1">
+            <div style="text-align: center">
+              <div
+                style="
+                  font-size: 2rem;
+                  margin-bottom: 0.5rem;
+                  color: rgba(200, 255, 0, 0.3);
+                "
+              >
+                ▶
+              </div>
+              <video class="work-thumb" autoplay muted loop playsinline>
+                <source
+                  src="{{ url_for('static', filename='videos/googal.mp4') }}"
+                  type="video/mp4"
+                />
+              </video>
+            </div>
+          </div>
+          <div class="work-overlay">
+            <div class="work-info">
+              <div class="work-cat">Motion Graphics</div>
+              <div class="work-title">Brand Identity Animation</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="work-item" data-cat="shortform">
+          <div class="work-placeholder c2">
+            <div style="text-align: center">
+              <video class="work-thumb" autoplay muted loop playsinline>
+                <source
+                  src="{{ url_for('static', filename='videos/m1.mp4') }}"
+                  type="video/mp4"
+                />
+              </video>
+            </div>
+          </div>
+          <div class="work-overlay">
+            <div class="work-info">
+              <div class="work-cat">Short-form</div>
+              <div class="work-title">IG Reel – informal</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="work-item" data-cat="motion">
+          <div class="work-placeholder c3">
+            <div style="text-align: center">
+              <video class="work-thumb" autoplay muted loop playsinline>
+                <source
+                  src="{{ url_for('static', filename='videos/apple1.mp4') }}"
+                  type="video/mp4"
+                />
+              </video>
+            </div>
+          </div>
+          <div class="work-overlay">
+            <div class="work-info">
+              <div class="work-cat">Motion Graphics</div>
+              <div class="work-title">Explainer Animation</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="work-item" data-cat="shortform">
+          <div class="work-placeholder c4">
+            <div style="text-align: center">
+              <video class="work-thumb" autoplay muted loop playsinline>
+                <source
+                  src="{{ url_for('static', filename='videos/m2.mp4') }}"
+                  type="video/mp4"
+                />
+              </video>
+            </div>
+          </div>
+          <div class="work-overlay">
+            <div class="work-info">
+              <div class="work-cat">Short-form</div>
+              <div class="work-title">TikTok Series – Fashion Brand</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="work-item" data-cat="other">
+          <div class="work-placeholder c5">
+            <div style="text-align: center">
+              <video class="work-thumb" autoplay muted loop playsinline>
+                <source
+                  src="{{ url_for('static', filename='videos/DISPLAY.mp4') }}"
+                  type="video/mp4"
+                />
+              </video>
+            </div>
+          </div>
+          <div class="work-overlay">
+            <div class="work-info">
+              <div class="work-cat">Other</div>
+              <div class="work-title">Cinematic Brand Film</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="work-item" data-cat="motion">
+          <div class="work-placeholder c6">
+            <div style="text-align: center">
+              <video class="work-thumb" autoplay muted loop playsinline>
+                <source
+                  src="{{ url_for('static', filename='videos/lyrics.mp4') }}"
+                  type="video/mp4"
+                />
+              </video>
+            </div>
+          </div>
+          <div class="work-overlay">
+            <div class="work-info">
+              <div class="work-cat">Motion Graphics</div>
+              <div class="work-title">Animated Typography</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENTS & STATS -->
+    <section id="clients">
+      <div class="clients-inner">
+        <div>
+          <div class="section-label reveal">Track Record</div>
+          <h2 class="section-title reveal reveal-delay-1">
+            Numbers<br />that speak.
+          </h2>
+          <p class="section-sub reveal reveal-delay-2">
+            Every number here represents a deadline hit, a client happy, and a
+            project that actually moved people.
+          </p>
+
+          <div class="stats-grid">
+            <div class="stat-card reveal reveal-delay-1">
+              <div class="stat-num" data-target="60" data-suffix="+">0+</div>
+              <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-card reveal reveal-delay-2">
+              <div class="stat-num" data-target="35" data-suffix="+">0+</div>
+              <div class="stat-label">Clients Worked With</div>
+            </div>
+            <div class="stat-card reveal reveal-delay-3">
+              <div class="stat-num" data-target="4" data-suffix="+">0+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-card reveal reveal-delay-1">
+              <div class="stat-num" data-target="100" data-suffix="%">0%</div>
+              <div class="stat-label">Client Satisfaction</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-label reveal">Brands</div>
+          <h2 class="section-title reveal reveal-delay-1">
+            Trusted<br />by brands.
+          </h2>
+          <p class="section-sub reveal reveal-delay-2">
+            From startups to established names — here's who has trusted their
+            motion to me.
+          </p>
+
+          <div
+            class="logo-marquee reveal reveal-delay-3"
+            style="margin-top: 3rem"
+          >
+            <div class="logo-track">
+              <div class="logo-item">TSUMYOKI</div>
+              <div class="logo-item">VENSERTO</div>
+              <div class="logo-item">RCB FANARMY OFFICIAL</div>
+              <div class="logo-item">freelance</div>
+              <div class="logo-item">STARTUP INC</div>
+              <div class="logo-item">MEDIA GROUP</div>
+              <!-- duplicated for seamless loop -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div style="text-align: center; max-width: 600px; margin: 0 auto 1rem">
+        <div class="section-label reveal" style="justify-content: center">
+          What I Do
+        </div>
+        <h2 class="section-title reveal reveal-delay-1">
+          Services<br />I offer.
+        </h2>
+        <p
+          class="section-sub reveal reveal-delay-2"
+          style="margin: 1rem auto 0; max-width: 400px"
+        >
+          End-to-end motion and editing work. No middlemen, no delays — just
+          clean output.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">🎬</div>
+          <div class="service-name">Motion Graphics</div>
+          <p class="service-desc">
+            Logo animations, UI motion, kinetic typography, and explainer
+            animations that communicate ideas clearly and memorably.
+          </p>
+          <div class="service-tags">
+            <span class="tag">After Effects</span>
+            <span class="tag">Logo Anim</span>
+            <span class="tag">UI Motion</span>
+            <span class="tag">Explainers</span>
+          </div>
+        </div>
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon">📱</div>
+          <div class="service-name">Short-Form Editing</div>
+          <p class="service-desc">
+            High-retention Reels, TikToks, and Shorts built for the algorithm.
+            Fast-paced, trend-aware, and hook-first.
+          </p>
+          <div class="service-tags">
+            <span class="tag">IG Reels</span>
+            <span class="tag">TikTok</span>
+            <span class="tag">YT Shorts</span>
+            <span class="tag">Captions</span>
+          </div>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-icon">🎥</div>
+          <div class="service-name">Brand & Creative Edits</div>
+          <p class="service-desc">
+            Cinematic brand films, YouTube edits, and creative experiments that
+            give your brand a visual identity worth remembering.
+          </p>
+          <div class="service-tags">
+            <span class="tag">Brand Films</span>
+            <span class="tag">YouTube</span>
+            <span class="tag">Premiere Pro</span>
+            <span class="tag">Color Grade</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta">
+      <div class="cta-bg"></div>
+      <div class="cta-inner">
+        <div class="section-label reveal" style="justify-content: center">
+          Let's Build
+        </div>
+        <h2 class="section-title reveal reveal-delay-1">
+          Need motion design<br />for your brand?
+        </h2>
+        <p class="cta-sub reveal reveal-delay-2">
+          Fill out the form and I'll get back to you within 24 hours. No
+          ghosting, no endless back-and-forth — just results.
+        </p>
+        <div class="reveal reveal-delay-3">
+          <a
+            href="https://forms.google.com"
+            target="_blank"
+            rel="noopener"
+            class="btn-primary"
+            style="font-size: 1.05rem; padding: 1.1rem 3rem"
+          >
+            START A PROJECT
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path
+                d="M1 7h12M7 1l6 6-6 6"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-logo">MUAAVIYA<span>.</span></div>
+      <div class="footer-copy">© 2026 Muaaviya. All rights reserved.</div>
+      <ul class="footer-links">
+        <li>
+          <a href="https://instagram.com" target="_blank" rel="noopener">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <circle cx="12" cy="12" r="5" />
+              <circle
+                cx="17.5"
+                cy="6.5"
+                r="1"
+                fill="currentColor"
+                stroke="none"
+              />
+            </svg>
+            Instagram
+          </a>
+        </li>
+        <li>
+          <a href="https://youtube.com" target="_blank" rel="noopener">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <rect x="2" y="6" width="20" height="14" rx="3" />
+              <path d="m10 9 5 3-5 3V9z" fill="currentColor" stroke="none" />
+            </svg>
+            YouTube
+          </a>
+        </li>
+        <li>
+          <a href="https://behance.net" target="_blank" rel="noopener">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M9.5 6H4v12h5.5c2.5 0 4.5-1.5 4.5-4 0-1.5-.7-2.6-1.7-3.2C13.1 10.2 13.5 9.2 13.5 8c0-1.1-.5-2-5z M8 8h1.5c.8 0 1.5.5 1.5 1.5S10.3 11 9.5 11H8V8zm0 5h1.5c.8 0 1.5.5 1.5 1.5S10.3 16 9.5 16H8v-3zM16 8h4.5M16 11h4.5M20 9c0-2.5-1.5-3-4-3s-4 1.5-4 4 1 4 4 4c2 0 3.2-.7 3.8-2"
+              />
+            </svg>
+            Behance
+          </a>
+        </li>
+        <li>
+          <a href="mailto:hello@yourname.com">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m2 4 10 9 10-9" />
+            </svg>
+            Email
+          </a>
+        </li>
+      </ul>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  </body>
+</html>
